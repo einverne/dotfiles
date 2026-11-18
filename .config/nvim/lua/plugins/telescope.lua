@@ -55,6 +55,13 @@ return {
             ignore_current_buffer = true, -- 不显示当前正在编辑的 buffer
           },
         },
+        extensions = {
+          fzf = {
+            -- 默认 smart_case：输入含大写就区分大小写。改成始终不区分，
+            -- 对所有走 fzf 排序的 picker 生效（,f / ,F / ,fb / ,m 等）。
+            case_mode = "ignore_case",
+          },
+        },
       })
       pcall(telescope.load_extension, "fzf")
     end,
