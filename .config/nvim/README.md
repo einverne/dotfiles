@@ -52,7 +52,6 @@ lua/plugins/*.lua        # 各插件的独立配置
 | indent-blankline | vim-indent-guides | 缩进参考线 |
 | mini.trailspace | vim-better-whitespace | 行尾空白 |
 | which-key.nvim | — | 按键提示 |
-| render-markdown | vim-markdown | Markdown 渲染 |
 | obsidian.nvim | — | Obsidian 仓库笔记（双链/反链/日记） |
 | sonokai | molokai | Monokai 风格主题 |
 
@@ -297,7 +296,7 @@ obsidian.nvim 只认 `{{date}}` / `{{title}}`，套上去只会把原始标记�
 
 > 模板 `Template/Jekyll Template.md` 的 `title:` 已改成 `"{{title}}"`（在 vault 里，不在本仓库）。
 
-两个刻意关掉的默认行为：`ui`（渲染让给 render-markdown.nvim，否则抢 conceal）、
+两个刻意关掉的默认行为：`ui`（不在编辑器里渲染 markdown，保持纯文本 + Treesitter 高亮）、
 `frontmatter`（既避免保存时往既有 Jekyll 风格笔记里塞 `id:` 污染 Syncthing 同步，
 也保证上面的模板头不被重写）。
 
