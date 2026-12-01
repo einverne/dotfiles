@@ -158,7 +158,8 @@ return {
         name = "telescope.nvim",
       },
 
-      -- 不在编辑器里渲染 markdown，只保留 Treesitter 语法高亮。
+      -- 渲染交给 plugins/markdown.lua 里的 markview.nvim（hybrid 模式）。
+      -- 两边同时开会抢 conceallevel 和 extmark，画面会花。
       ui = { enable = false },
 
       -- 不自动改写 frontmatter。两个原因：
