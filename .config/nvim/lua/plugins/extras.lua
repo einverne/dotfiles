@@ -7,7 +7,7 @@ return {
     ft = { "beancount", "bean" },
     init = function()
       -- 迁移自原 vundle_vimrc 的 beancount 设置
-      vim.g.beancount_root = "~/Sync/beancount/main.bean"
+      vim.g.beancount_root = "~/personal/beancount/main.bean"
       vim.g.beancount_account_completion = "chunks"
       vim.g.beancount_detailed_first = 1
     end,

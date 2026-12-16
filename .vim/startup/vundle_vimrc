@@ -251,12 +251,12 @@ let g:snipMate = {'snippet_version': 1}
 " beancount
 filetype plugin on
 set omnifunc=syntaxcomplete#Complete
-let g:beancount_root = "~/Sync/beancount/main.bean"
+let g:beancount_root = "~/personal/beancount/main.bean"
 let g:beancount_account_completion = 'chunks'
 let g:beancount_detailed_first = 1
 autocmd FileType bean inoremap . .<c-o>:AlignCommodity<cr>
 autocmd FileType bean inoremap <Tab> <c-x><c-o>
 
-let b:beancount_root = '~/Sync/beancount/main.bean'
+let b:beancount_root = '~/personal/beancount/main.bean'
 
 let g:vim_markdown_toc_autofit = 1

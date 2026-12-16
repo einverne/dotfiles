@@ -165,8 +165,8 @@ fi
 
 [[ -d /usr/local/opt/gnu-sed/libexec/gnubin ]] && export PATH="/usr/local/opt/gnu-sed/libexec/gnubin:$PATH"
 
-if [[ -d $HOME/Sync/beancount ]]; then
-	export BEANCOUNT_ROOT=$HOME/Sync/beancount
+if [[ -d $HOME/personal/beancount ]]; then
+	export BEANCOUNT_ROOT=$HOME/personal/beancount
 fi
 
 
