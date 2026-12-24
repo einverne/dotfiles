@@ -32,6 +32,7 @@ brew "terminal-notifier"
 brew "tldr"
 brew "tmux"
 brew "tree"
+brew "tuicr"
 brew "watch"
 brew "zsh"
 

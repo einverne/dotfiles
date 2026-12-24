@@ -1,0 +1,25 @@
+# tuicr 配置，链接到 ~/.config/tuicr/config.toml（dotbot，见 config/install.conf.yml）
+# 全部选项：https://github.com/agavra/tuicr/blob/main/docs/CONFIG.md
+
+# 主题跟随系统深浅色
+appearance = "system"
+
+# Rex 的 Review 布局里 tuicr 只占右上一块，unified 比 side-by-side 好读；需要时 :diff 切换
+diff_view = "unified"
+
+editor = "nvim"
+username = "einverne"
+
+# 光标上下至少留 5 行，翻 diff 时能看到上下文
+scroll_offset = 5
+
+# 评论分类，导出给 Agent 时带上 [ISSUE] 这类标签
+comment_types = [
+  { id = "issue", definition = "must fix", color = "red" },
+  { id = "suggestion", definition = "possible improvement" },
+  { id = "question", definition = "ask for clarification", color = "yellow" },
+  { id = "nit", label = "nitpick", definition = "small optional tweak", color = "#d19a66" },
+]
+
+[export]
+intro = "I reviewed your changes and have the following comments. Please address them."

@@ -43,3 +43,6 @@
     ~/.config/herdr/config.toml:
       path: .config/herdr/config.toml
       create: true
+    ~/.config/tuicr/config.toml:
+      path: .config/tuicr/config.toml
+      create: true
