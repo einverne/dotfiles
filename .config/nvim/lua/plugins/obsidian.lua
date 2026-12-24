@@ -158,7 +158,7 @@ return {
         name = "telescope.nvim",
       },
 
-      -- 渲染交给 plugins/markdown.lua 里的 markview.nvim（hybrid 模式）。
+      -- 渲染交给 plugins/markdown.lua 里的 render-markdown.nvim。
       -- 两边同时开会抢 conceallevel 和 extmark，画面会花。
       ui = { enable = false },
 

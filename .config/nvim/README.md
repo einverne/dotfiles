@@ -52,7 +52,7 @@ lua/plugins/*.lua        # 各插件的独立配置
 | indent-blankline | vim-indent-guides | 缩进参考线 |
 | mini.trailspace | vim-better-whitespace | 行尾空白 |
 | which-key.nvim | — | 按键提示 |
-| markview.nvim | vim-markdown | Markdown 渲染（hybrid 模式：光标所在节点显示原文），`,um` 开关 |
+| render-markdown | vim-markdown | Markdown 渲染，`,um` 开关 |
 | markdown-oxide (LSP) | — | Markdown 双链补全/反链/悬停预览/断链诊断，分工见下方「Markdown LSP」 |
 | obsidian.nvim | — | Obsidian 仓库笔记（双链/反链/日记） |
 | sonokai | molokai | Monokai 风格主题 |
@@ -311,7 +311,7 @@ obsidian.nvim 只认 `{{date}}` / `{{title}}`，套上去只会把原始标记�
 
 > 模板 `Template/Jekyll Template.md` 的 `title:` 已改成 `"{{title}}"`（在 vault 里，不在本仓库）。
 
-两个刻意关掉的默认行为：`ui`（渲染交给 markview.nvim，两边同时开会抢 conceal）、
+两个刻意关掉的默认行为：`ui`（渲染让给 render-markdown.nvim，否则抢 conceal）、
 `frontmatter`（既避免保存时往既有 Jekyll 风格笔记里塞 `id:` 污染 Syncthing 同步，
 也保证上面的模板头不被重写）。
 
@@ -321,7 +321,7 @@ obsidian.nvim 只认 `{{date}}` / `{{title}}`，套上去只会把原始标记�
 - `:Mason`     管理语言服务器
 - `:checkhealth` 排查环境问题
 - `:checkhealth obsidian` 排查笔记仓库配置
-- `:checkhealth markview` 排查 markdown 渲染（缺哪些 Treesitter 解析器等）
+- `:checkhealth render-markdown` 排查 markdown 渲染（缺哪些 Treesitter 解析器等）
 
 ### 重新编译 telescope-fzf-native
 
